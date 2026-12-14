@@ -1,0 +1,2 @@
+# marketing
+palmAi marketing

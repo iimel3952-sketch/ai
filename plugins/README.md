@@ -1,0 +1,2 @@
+# plugins
+palmAi plugins

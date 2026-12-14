@@ -1,0 +1,1 @@
+document.getElementById('f').onsubmit=e=>{e.preventDefault();let q=document.getElementById('q').value;let c=document.getElementById('chat');c.innerHTML+=`<p><b>You:</b> ${q}</p><p><b>palmAi:</b> ${q.toLowerCase().includes('truck')?'Truck Life USA: Texas diesel pickups, mud, haul, race.':'I heard: '+q}</p>`}
